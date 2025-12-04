@@ -128,3 +128,4 @@ npm start
 
 The app is now fully migrated to Next.js and production-ready! 🎉
 
+

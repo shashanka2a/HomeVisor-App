@@ -12,6 +12,10 @@ export const metadata: Metadata = {
   description: 'Manage and monitor your home assets with AI-powered insights. Track HVAC systems, water heaters, furnaces, and more.',
   keywords: ['home management', 'HVAC', 'home maintenance', 'asset tracking'],
   authors: [{ name: 'HomeVisor' }],
+  icons: {
+    icon: '/icon.svg',
+    apple: '/icon.svg',
+  },
   openGraph: {
     title: 'HomeVisor - Your 24/7 Home Manager',
     description: 'Manage and monitor your home assets with AI-powered insights.',
